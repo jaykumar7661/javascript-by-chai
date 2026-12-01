@@ -1,2 +1,2 @@
 # javascript-by-chai
-my seceond repositoty of javascript
+my second repositoty of javascript
